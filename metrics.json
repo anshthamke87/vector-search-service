@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "name": "Vector Search Service",
+    "description": "Production-ready semantic search for book catalog",
+    "created": "2025-08-20T05:14:58.740922",
+    "author": "Ansh Thamke",
+    "version": "1.0.0"
+  },
+  "dataset": {
+    "source": "Goodbooks-10k",
+    "total_books": 9992,
+    "unique_authors": 4662,
+    "year_range": [
+      1750,
+      2017
+    ],
+    "rating_range": [
+      2.47,
+      4.82
+    ],
+    "embedding_dimension": 384,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+  },
+  "performance": {
+    "recall_at_10": 1.0,
+    "recall_at_5": 1.0,
+    "recall_at_20": 0.999,
+    "p95_latency_ms": 0.8,
+    "index_size_mb": 17.2,
+    "build_time_seconds": 5.22,
+    "embeddings_size_mb": 15.3,
+    "overhead_ratio": 0.18
+  },
+  "intelligence": {
+    "spell_checker_terms": 9992,
+    "synonym_mappings": 49,
+    "avg_normalization_time_ms": 28.3,
+    "fallback_success_rate": "High",
+    "typo_correction": "Active",
+    "synonym_expansion": "Active"
+  },
+  "api": {
+    "framework": "FastAPI",
+    "demo_framework": "Streamlit",
+    "endpoints": [
+      "/search",
+      "/similar",
+      "/health",
+      "/stats"
+    ],
+    "documentation": "Auto-generated Swagger/OpenAPI",
+    "docker_support": true,
+    "test_coverage": "Comprehensive"
+  },
+  "deployment": {
+    "containerized": true,
+    "docker_compose": true,
+    "health_checks": true,
+    "monitoring": true,
+    "production_ready": true
+  }
+}

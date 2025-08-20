@@ -1,0 +1,13 @@
+batch_size: 128
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+filter_fields:
+- authors
+- original_publication_year
+- average_rating
+max_items: null
+min_title_length: 3
+random_seed: 42
+text_fields:
+- title
+- authors
+- original_publication_year

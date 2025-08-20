@@ -1,0 +1,16 @@
+{
+  "index_type": "HNSW",
+  "M": 32,
+  "efConstruction": 200,
+  "efSearch_options": [
+    32,
+    64,
+    128,
+    256
+  ],
+  "metric": "cosine_similarity",
+  "build_time_seconds": 5.486148834228516,
+  "num_vectors": 9992,
+  "dimension": 384,
+  "index_size_mb": 17.226625442504883
+}

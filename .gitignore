@@ -1,0 +1,116 @@
+# Vector Search Service .gitignore
+
+# Large data files (keep structure, ignore content)
+data/*.csv
+data/*.json
+data/*.parquet
+data/*.txt
+data/*.zip
+
+# Model artifacts (too large for git)
+artifacts/*.npy
+artifacts/*.pkl
+artifacts/*.parquet
+artifacts/embeddings/
+artifacts/models/
+
+# FAISS indices
+indices/*/index.faiss
+indices/*/index.*
+
+# Evaluation results
+eval/*.jsonl
+eval/*.csv
+reports/*.csv
+reports/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pth
+*.pt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Keep important empty directories
+!data/.gitkeep
+!artifacts/.gitkeep
+!indices/.gitkeep
+!eval/.gitkeep
+!reports/.gitkeep

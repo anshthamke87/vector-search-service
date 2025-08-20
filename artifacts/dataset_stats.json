@@ -1,0 +1,14 @@
+{
+  "total_items": 9992,
+  "embedding_dimension": 384,
+  "embedding_size_mb": 15.347712,
+  "unique_authors": 4662,
+  "year_range": [
+    -1750,
+    2017
+  ],
+  "rating_range": [
+    2.47,
+    4.82
+  ]
+}
